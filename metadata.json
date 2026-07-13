@@ -1,0 +1,6 @@
+{
+  "name": "Asesmen Kebugaran SMP PGRI Jatiuwung",
+  "description": "Aplikasi Asesmen Kebugaran Awal MPLS Ramah TP. 2026-2027 SMP PGRI Jatiuwung dengan fitur upload data siswa dari file Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
